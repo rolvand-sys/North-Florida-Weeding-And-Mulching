@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --cv-primary: #B83252;
+  --cv-primary-dark: #942540;
+  --cv-primary-ink: #942540;
+  --cv-accent: #F2C6CF;
+  --cv-light-green: #9EC2B5;
+  --cv-sage: #526D65;
+  --cv-sage-soft: #EBF0EE;
+  --cv-dark-surface: #182421;
+  --cv-dark-card: #21312D;
+  --cv-canvas: #FAF8F6;
+  --cv-border: #D8DFDC;
+  --cv-ink: #182421;
+}
+
+@theme {
+  --font-display: "Barlow Condensed", "Arial Narrow", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Aleo", Georgia, ui-serif, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--cv-canvas);
+    color: var(--cv-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: 0.015em;
+  }
+}
+
+.wood-grain-band {
+  background-color: var(--cv-dark-surface);
+  background-image:
+    radial-gradient(ellipse at 18% 22%, rgba(184, 50, 82, 0.14) 0%, transparent 56%),
+    radial-gradient(ellipse at 84% 78%, rgba(158, 194, 181, 0.12) 0%, transparent 52%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.025) 0%, transparent 100%);
+}
+
+@media print {
+  @page {
+    size: letter portrait;
+    margin: 0.35in;
+  }
+
+  html,
+  body {
+    background-color: #ffffff !important;
+    color: #182421 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "North Florida Weeding And Mulching",
+  "description": "North Florida Weeding And Mulching | Weeding, Mulch Installation, Pine Straw &amp; Garden Bed Care — St. Augustine, FL\n17 4th St, Apt D, St. Augustine, FL 32080 · (516) 551-5184\nHand Weeding • Mulching • Pine Straw • Bed Edging &amp; Yard Cleanup",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
